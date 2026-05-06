@@ -1,0 +1,1 @@
+INDEX VERSION 1.134+C:\Users\k bhargav\Documents\PROJECTS\SpringBoot_FSAD\SpringBoot_FSAD\backend\coreservices\.metadata\.plugins\org.eclipse.jdt.core
